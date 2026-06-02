@@ -1,0 +1,31 @@
+# Python virtual environment - never push this, it's huge
+venv/
+env/
+.env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variable files (may contain secrets)
+.env
+.env.local
+
+# macOS system files
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Docker volumes (if any get created locally)
+postgres-data/
+
+# Document folders — only samples should be tracked
+documents/incoming/*
+documents/processed/*

@@ -1,0 +1,11 @@
+date,description,debit,credit,balance
+2026-05-01,Opening Balance,,,50000.00
+2026-05-02,Amazon Pay - Order #4521,1250.00,,48750.00
+2026-05-03,Salary Credit,,85000.00,133750.00
+2026-05-05,Electricity Bill - BESCOM,2100.00,,131650.00
+2026-05-07,Zomato Food Order,650.00,,131000.00
+2026-05-10,UPI Transfer to Rahul,5000.00,,126000.00
+2026-05-12,Netflix Subscription,649.00,,125351.00
+2026-05-15,Freelance Payment Received,,15000.00,140351.00
+2026-05-18,Petrol - HP Pump,3200.00,,137151.00
+2026-05-20,ATM Withdrawal,10000.00,,127151.00

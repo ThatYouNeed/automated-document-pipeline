@@ -41,6 +41,8 @@ services:
       - _PIP_ADDITIONAL_REQUIREMENTS=confluent-kafka
     volumes:
       - ./dags:/opt/airflow/dags
+      - ./extractors:/opt/airflow/extractors
+      - ./documents:/opt/airflow/documents
     ports:
       - "8080:8080"
     depends_on:

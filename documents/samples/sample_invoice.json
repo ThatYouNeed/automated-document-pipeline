@@ -1,0 +1,16 @@
+{
+  "vendor_name": "TechSupply India Pvt Ltd",
+  "invoice_number": "INV-2026-00892",
+  "invoice_date": "2026-05-01",
+  "due_date": "2026-05-31",
+  "currency": "INR",
+  "line_items": [
+    { "description": "Laptop - Dell XPS 15", "quantity": 2, "unit_price": 95000.00, "amount": 190000.00 },
+    { "description": "Wireless Mouse", "quantity": 5, "unit_price": 1500.00, "amount": 7500.00 },
+    { "description": "USB-C Hub", "quantity": 3, "unit_price": 2500.00, "amount": 7500.00 }
+  ],
+  "subtotal": 205000.00,
+  "tax_rate": 18,
+  "tax_amount": 36900.00,
+  "total_amount": 241900.00
+}
